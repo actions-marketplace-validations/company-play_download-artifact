@@ -1,5 +1,5 @@
 name: 'fast-artifact download'
-description: 'Download build artifacts like actions/download-artifact, fetched in parallel ranges'
+description: 'Download build artifacts like actions/download-artifact v8.0.2, fetched in parallel ranges'
 author: 'Play'
 branding:
   icon: 'download-cloud'
